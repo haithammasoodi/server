@@ -9,7 +9,7 @@ using System.Text;
 
 namespace ProjectManagement.Repository.Repository
 {
-    internal class BaseRepository<TEntity> : IBaseRepository<TEntity> where TEntity : BaseEntity, new()
+    public class BaseRepository<TEntity> : IBaseRepository<TEntity> where TEntity : BaseEntity, new()
     {
         private readonly ProjectManagementDbContext context;
 
