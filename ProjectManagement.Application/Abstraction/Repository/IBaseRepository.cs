@@ -1,11 +1,12 @@
-﻿using System;
+﻿using ProjectManagement.Domain.Models;
+using System;
 using System.Collections.Generic;
 using System.Linq.Expressions;
 using System.Text;
 
 namespace ProjectManagement.Application.Abstraction.Repository
 {
-    public interface IBaseRepository<TEntity>
+    public interface IBaseRepository<TEntity> where TEntity : BaseEntity
     {
         #region asyncversion
         Task<int> AddAsync( TEntity model );
