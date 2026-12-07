@@ -1,3 +1,14 @@
 <Solution>
-  <Project Path="server/server.csproj" />
+  <Folder Name="/src/" />
+  <Folder Name="/src/API/">
+    <Project Path="ProjectManagement.Api/ProjectManagement.Api.csproj" Id="78b15155-c142-4e33-95c6-f63f8d8e1f1f" />
+  </Folder>
+  <Folder Name="/src/Core/">
+    <Project Path="ProjectManagement.Application/ProjectManagement.Application.csproj" Id="3075e911-bb7e-4bd9-842f-2510698a6985" />
+    <Project Path="ProjectManagement.Domain/ProjectManagement.Domain.csproj" Id="7d9e14e6-27ee-4783-8a68-5a66b4b0e7af" />
+  </Folder>
+  <Folder Name="/src/External/">
+    <Project Path="ProjectManagement.Infrastructure/ProjectManagement.Infrastructure.csproj" Id="1d61dddb-33c9-44a4-8afd-065fd2420f92" />
+    <Project Path="ProjectManagement.Repository/ProjectManagement.Repository.csproj" Id="218054ba-bfc6-42f1-b8a7-6cbfc1a09e16" />
+  </Folder>
 </Solution>
