@@ -4,10 +4,8 @@ using System.Text;
 
 namespace ProjectManagement.Domain.Models
 {
-    public class Project
+    public class Project : BaseEntity
     {
-        public Guid ProjectId { get; set; }
-
         public string ProjectName { get; set; } = string.Empty;
 
         public string ProjectDescription { get; set; } = string.Empty;
@@ -17,14 +15,14 @@ namespace ProjectManagement.Domain.Models
         //Ownership
         public Guid CreatorId { get; set; }
 
-        public User Creator { get; set; } = null!;
+        public User? Creator { get; set; }
 
 
         //one proj mult tasks
-        public ICollection<TaskItem> TaskItems { get; set; } = null!;
+        public ICollection<TaskItem>? TaskItems { get; set; }
 
 
         //ProjectMember rel
-        public ICollection<ProjectMember> ProjectMembers { get; set; } = null!;
+        public ICollection<ProjectMember>? ProjectMembers { get; set; }
     }
 }

@@ -8,14 +8,14 @@ namespace ProjectManagement.Domain.Models
     {
         public Guid UserId { get; set; }
 
-        public User User { get; set; } = null!;
+        public User? User { get; set; }
 
         public Guid ProjectId { get; set; }
 
-        public Project Project { get; set; } = null!;
+        public Project? Project { get; set; }
 
         public string Role { get; set; } = string.Empty;
 
-        public DateTime JoinedOn { get; set; }
+        public DateTime JoinedOn { get; set; } = DateTime.UtcNow;
     }
 }

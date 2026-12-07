@@ -4,32 +4,34 @@ using System.Text;
 
 namespace ProjectManagement.Domain.Models
 {
-    public class User
+    public class User : BaseEntity
     {
-        public Guid UserId { get; set; }
-
         public string UserName { get; set; } = string.Empty;
 
         public string UserEmail { get; set; } = string.Empty;
 
 
         //one user creates mult projs
-        public ICollection<Project> Projects { get; set; } = null!;
+        public ICollection<Project>? Projects { get; set; }
 
 
         //one user creates mult tasks
-        public ICollection<TaskItem> TaskItems { get; set; } = null!;
+        public ICollection<TaskItem>? TaskItems { get; set; }
 
 
         //one user creates mult comms
-        public ICollection<Comment> Comments { get; set; } = null!;
+        public ICollection<Comment>? Comments { get; set; }
 
 
         //ProjectMember rel
-        public ICollection<ProjectMember> ProjectMembers { get; set; } = null!;
+        public ICollection<ProjectMember>? ProjectMembers { get; set; }
 
 
         //one user has mult task assgn
-        public ICollection<TaskAssignment> Assignments { get; set; } = null!;
+        public ICollection<TaskAssignment>? Assignments { get; set; }
+
+
+        //one user has mult roles
+        public ICollection<UserRole>? UserRoles { get; set; }
     }
 }
