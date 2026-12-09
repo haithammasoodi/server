@@ -10,6 +10,8 @@ namespace ProjectManagement.Domain.Models
 
         public string UserEmail { get; set; } = string.Empty;
 
+        public string HashedPassword { get; set; } = string.Empty;
+
 
         //one user creates mult projs
         public ICollection<Project>? Projects { get; set; }

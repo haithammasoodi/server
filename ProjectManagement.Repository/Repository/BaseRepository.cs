@@ -79,9 +79,9 @@ namespace ProjectManagement.Repository.Repository
             return await context.Database.SqlQuery<TModel>( query ).FirstOrDefaultAsync();
         }
 
-        public async Task<TModel?> FirstOrDefaultAsync<TModel>( Expression<Func<TModel, bool>> expression ) where TModel : class
+        public async Task<TEntity?> FirstOrDefaultAsync( Expression<Func<TEntity, bool>> expression )
         {
-            return await context.Set<TModel>().Where( expression ).FirstOrDefaultAsync();
+            return await context.Set<TEntity>().Where( expression ).FirstOrDefaultAsync();
         }
 
         public async Task<TModel?> LastOrDefaultAsync<TModel>( FormattableString query ) where TModel : class
@@ -89,9 +89,9 @@ namespace ProjectManagement.Repository.Repository
             return await context.Database.SqlQuery<TModel>( query ).LastOrDefaultAsync();
         }
 
-        public async Task<TModel?> LastOrDefaultAsync<TModel>( Expression<Func<TModel, bool>> expression ) where TModel : class
+        public async Task<TEntity?> LastOrDefaultAsync( Expression<Func<TEntity, bool>> expression )
         {
-            return await context.Set<TModel>().Where( expression ).LastOrDefaultAsync();
+            return await context.Set<TEntity>().Where( expression ).LastOrDefaultAsync();
         }
     }
 }

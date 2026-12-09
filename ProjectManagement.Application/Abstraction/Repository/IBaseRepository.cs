@@ -18,9 +18,11 @@ namespace ProjectManagement.Application.Abstraction.Repository
         Task<IEnumerable<TEntity>> FindByAsync( Expression<Func<TEntity, bool>> expression );
         Task<IEnumerable<TModel>> SqlQuery<TModel>( FormattableString query ) where TModel : class;
         Task<TModel?> FirstOrDefaultAsync<TModel>( FormattableString query ) where TModel : class;
-        Task<TModel?> FirstOrDefaultAsync<TModel>( Expression<Func<TModel, bool>> expression ) where TModel : class;
+        //Task<TModel?> FirstOrDefaultAsync<TModel>( Expression<Func<TModel, bool>> expression ) where TModel : class;
+        Task<TEntity?> FirstOrDefaultAsync( Expression<Func<TEntity, bool>> expression );
         Task<TModel?> LastOrDefaultAsync<TModel>( FormattableString query ) where TModel : class;
-        Task<TModel?> LastOrDefaultAsync<TModel>( Expression<Func<TModel, bool>> expression ) where TModel : class;
+        //Task<TModel?> LastOrDefaultAsync<TModel>( Expression<Func<TModel, bool>> expression ) where TModel : class;
+        Task<TEntity?> LastOrDefaultAsync( Expression<Func<TEntity, bool>> expression );
         Task<int> ExecuteSqlAsync( FormattableString query );
         Task<bool> ExistsAsync( Expression<Func<TEntity, bool>> expression );
         #endregion
