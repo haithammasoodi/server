@@ -23,6 +23,8 @@ namespace ProjectManagement.Api.CustomMiddlewares
 
             app.UseHttpsRedirection();
 
+            app.UseAuthentication();
+
             app.UseAuthorization();
 
             app.MapControllers();
